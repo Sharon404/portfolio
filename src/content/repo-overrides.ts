@@ -81,5 +81,18 @@ export const repoOverrides: Record<string, RepoOverride> = {
     },
     forceTop: true,
   },
+  portfolio: {
+    displayName: "Creative Portfolio",
+    description:
+      "A responsive portfolio for presenting design work, code projects, case studies, and creative production experience.",
+    liveUrl: "https://portfolio-gules-seven-48.vercel.app",
+    screenshot: {
+      src: "/projects/portfolio-screenshot.png",
+      alt: "Creative portfolio website homepage",
+      width: 1792,
+      height: 1024,
+    },
+    forceTop: true,
+  },
 };
 

@@ -254,4 +254,52 @@ export const designProjects: DesignProject[] = [
     outcome: "Added clean UI previews that improve first-glance understanding of product direction.",
     featured: false,
   },
+  {
+    id: "beds-trend-branding",
+    title: "BEDS - TREND Furniture Logo",
+    category: "branding",
+    tools: ["Graphic Design", "Canva"],
+    thumbnail: {
+      src: "/projects/beds-trend-logo.png",
+      alt: "BEDS - TREND Furniture Store logo",
+      width: 1200,
+      height: 800,
+    },
+    gallery: [
+      {
+        src: "/projects/beds-trend-logo.png",
+        alt: "BEDS - TREND Furniture Store logo presentation",
+        width: 1200,
+        height: 800,
+      },
+    ],
+    challenge: "Create a warm, recognizable identity for a modern furniture retailer.",
+    process: "Combined a furniture-inspired icon, bold wordmark, and earthy color palette for strong shelf and digital recognition.",
+    outcome: "Delivered a versatile furniture brand logo suited to storefront, packaging, and social media use.",
+    featured: true,
+  },
+  {
+    id: "hair-care-campaign",
+    title: "Rosemary Mint Hair Care Campaign",
+    category: "social",
+    tools: ["Graphic Design", "Canva"],
+    thumbnail: {
+      src: "/projects/hair-care-campaign-banner.png",
+      alt: "Rosemary Mint hair care campaign banner",
+      width: 1200,
+      height: 800,
+    },
+    gallery: [
+      {
+        src: "/projects/hair-care-campaign-banner.png",
+        alt: "Rosemary Mint hair care promotional campaign",
+        width: 1200,
+        height: 800,
+      },
+    ],
+    challenge: "Present a natural hair care product range in a premium, benefit-led campaign visual.",
+    process: "Balanced warm burgundy, gold, and cream tones with clear benefit messaging and a strong product hierarchy.",
+    outcome: "Created a polished campaign banner designed for beauty promotion and social commerce.",
+    featured: true,
+  },
 ];
