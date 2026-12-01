@@ -50,9 +50,10 @@ export const repoOverrides: Record<string, RepoOverride> = {
     screenshot: {
       src: "/projects/tutorial-app-screenshot.png",
       alt: "Tutorial App live interface preview",
-      width: 1200,
-      height: 800,
+      width: 1792,
+      height: 1024,
     },
+    forceTop: true,
   },
   "sacco-management-system": {
     displayName: "Sacco Management System",
@@ -64,6 +65,19 @@ export const repoOverrides: Record<string, RepoOverride> = {
       alt: "Sacco Management System dashboard UI with finance cards and transaction table",
       width: 1200,
       height: 800,
+    },
+    forceTop: true,
+  },
+  "furniture-store": {
+    displayName: "BEDS - Trend Furniture",
+    description:
+      "Modern furniture storefront with responsive product browsing, curated collections, cart experiences, and a polished retail interface.",
+    liveUrl: "https://furniture-store-b5xv.onrender.com/",
+    screenshot: {
+      src: "/projects/furniture-store-screenshot.png",
+      alt: "BEDS - Trend Furniture live storefront preview",
+      width: 1792,
+      height: 1024,
     },
     forceTop: true,
   },

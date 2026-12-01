@@ -33,4 +33,21 @@ export const fallbackCodeProjects: CodeProject[] = [
     featured: true,
     source: "manual",
   },
+  {
+    id: "tutorial-app",
+    name: "Tutorial App",
+    description:
+      "A learning content management dashboard for organizing programs, competencies, courses, uploads, and structured educational content.",
+    stack: ["Web Application"],
+    repoUrl: "https://github.com/Sharon404",
+    liveUrl: "https://tutorial-app-iac8.onrender.com/",
+    screenshot: {
+      src: "/projects/tutorial-app-screenshot.png",
+      alt: "ProofOS Tutorial App dashboard",
+      width: 1792,
+      height: 1024,
+    },
+    featured: true,
+    source: "manual",
+  },
 ];
